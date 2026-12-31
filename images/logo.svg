@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Skill Tree Logo">
+  <rect width="64" height="64" rx="14" fill="#0D0D10"/>
+  <path d="M32 50V30M32 30L18 20M32 30L46 20M32 22V12" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="50" r="5" fill="#DC2626"/>
+  <circle cx="32" cy="30" r="5.5" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+  <circle cx="18" cy="20" r="5" fill="#DC2626"/>
+  <circle cx="46" cy="20" r="5" fill="#DC2626"/>
+  <circle cx="32" cy="12" r="5" fill="#F59E0B"/>
+</svg>

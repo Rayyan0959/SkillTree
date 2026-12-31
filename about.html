@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Skill Tree</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="Skill Tree logo">
+        Skill<span>Tree</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="games.html" class="">Games</a></li>
+          <li><a href="guide.html" class="">Wiki Reader</a></li>
+          <li><a href="submit.html" class="">Submit Guide</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark or light mode">Dark Mode</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>About Skill Tree</h1>
+        <p>A lightweight, ad-free gaming wiki designed around clarity, speed, and mastering game mechanics.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="feature-grid" style="margin-bottom:2.5rem;">
+          <div class="feature-card">
+            <h3>Project Mission</h3>
+            <p>Replace cluttered wiki templates with a crisp red, white, and black interface where players can actually focus on learning.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Technologies Used</h3>
+            <p>Built with semantic HTML5, responsive CSS3 (Flexbox, Grid, custom properties), and modular Vanilla JavaScript with localStorage.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Easy to Expand</h3>
+            <p>Every game guide loads dynamically from a single structured file (<code>js/data.js</code>), making new additions effortless.</p>
+          </div>
+        </div>
+
+        <h2 style="margin-bottom:1rem;">Frequently Asked Questions</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">How does Skill Tree work without a backend server? <span>+</span></button>
+            <div class="accordion-body">All game guides live in <code>js/data.js</code>, and interactive states like bookmarks, dark/light theme preference, and draft submissions are saved locally using the browser's <code>localStorage</code> API.</div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">How do I add a new game to the wiki? <span>+</span></button>
+            <div class="accordion-body">Open <code>js/data.js</code> in VS Code, copy one of the existing game objects inside <code>GAMES_DATA</code>, update its title, genre, image path, controls, and tips, and save. Both the Home/Games cards and the Wiki Reader update automatically.</div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">Why was the Red, White, and Black theme chosen? <span>+</span></button>
+            <div class="accordion-body">High-contrast surfaces keep long reading sessions comfortable, while crimson red highlights interactive elements, buttons, and key navigation without visual clutter.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:#FFFFFF;">Skill<span style="color:var(--red);">Tree</span></strong> — Clean, ad-free game guides and mechanics wiki.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="guide.html">Wiki Reader</a>
+        <a href="submit.html">Submit Guide</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

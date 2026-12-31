@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiki Reader — Skill Tree</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="Skill Tree logo">
+        Skill<span>Tree</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="games.html" class="">Games</a></li>
+          <li><a href="guide.html" class="active">Wiki Reader</a></li>
+          <li><a href="submit.html" class="">Submit Guide</a></li>
+          <li><a href="about.html" class="">About</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark or light mode">Dark Mode</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section" style="padding-top:2rem;">
+      <div class="container guide-layout">
+        <aside class="sidebar">
+          <h3>Switch Game</h3>
+          <ul class="toc-list" id="otherGuidesList"></ul>
+          <h3>Quick Facts</h3>
+          <div class="quick-facts" id="quickFacts"></div>
+        </aside>
+
+        <article class="guide-article">
+          <img id="guideBanner" class="guide-banner-img" src="https://cdn.akamai.steamstatic.com/steam/apps/1778820/header.jpg" alt="Game banner">
+          <div class="guide-content">
+            <div class="guide-top">
+              <div>
+                <div style="display:flex; gap:0.5rem; align-items:center; margin-bottom:0.45rem;">
+                  <span class="badge badge-red" id="guideGenre">Fighting</span>
+                  <span class="badge badge-gold" id="guideDifficulty">Difficulty: Hard</span>
+                </div>
+                <h1 id="guideTitle" style="font-size:2rem; font-weight:900;">Tekken 8</h1>
+              </div>
+              <button type="button" class="btn btn-outline" id="bookmarkBtn">☆ Bookmark Guide</button>
+            </div>
+
+            <div class="guide-tabs" role="tablist">
+              <button type="button" class="tab-btn active" data-tab="tabOverview" role="tab">Overview</button>
+              <button type="button" class="tab-btn" data-tab="tabControls" role="tab">Controls &amp; Bindings</button>
+              <button type="button" class="tab-btn" data-tab="tabTips" role="tab">Pro Tips</button>
+            </div>
+
+            <div class="tab-panel active" id="tabOverview">
+              <p id="guideOverview" style="font-size:1.03rem;"></p>
+              <div class="tip-box gold" style="margin-top:1.25rem;">
+                <strong>Skill Tree Tip:</strong> Use the <em>Bookmark Guide</em> button above to save this game to your local list under <strong>Games → ★ Bookmarked</strong>.
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tabControls">
+              <p style="color:var(--ink-muted); margin-bottom:0.75rem;">Recommended core inputs and custom shortcuts:</p>
+              <table class="guide-table">
+                <thead>
+                  <tr>
+                    <th>Action / Mechanic</th>
+                    <th>Recommended Input</th>
+                  </tr>
+                </thead>
+                <tbody id="controlsTableBody"></tbody>
+              </table>
+            </div>
+
+            <div class="tab-panel" id="tabTips">
+              <p style="color:var(--ink-muted);">Actionable habits that speed up improvement:</p>
+              <ul class="guide-list" id="proTipsList"></ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:#FFFFFF;">Skill<span style="color:var(--red);">Tree</span></strong> — Clean, ad-free game guides and mechanics wiki.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="guide.html">Wiki Reader</a>
+        <a href="submit.html">Submit Guide</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

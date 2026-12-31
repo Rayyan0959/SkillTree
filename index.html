@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Skill Tree</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="Skill Tree logo">
+        Skill<span>Tree</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="games.html" class="">Games</a></li>
+          <li><a href="guide.html" class="">Wiki Reader</a></li>
+          <li><a href="submit.html" class="">Submit Guide</a></li>
+          <li><a href="about.html" class="">About</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark or light mode">Dark Mode</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">Level Up Your Knowledge</span>
+          <h1>Game Guides Without the <span>Wiki Clutter.</span></h1>
+          <p>Skill Tree is a fast, clean, and distraction-free gaming wiki built for players who just want clear mechanics, keybind tips, and strategies that work.</p>
+          <form class="hero-search" id="heroSearchForm" role="search">
+            <input type="search" id="heroSearchInput" placeholder="Search games (e.g., Tekken 8, CS2, GTA VI, Fortnite)..." aria-label="Search games">
+            <button type="submit" class="btn btn-primary">Search Wiki</button>
+          </form>
+          <div class="hero-tags">
+            <span>Popular:</span>
+            <a href="guide.html?game=tekken8">Tekken 8</a>
+            <a href="guide.html?game=arena-breakout">Arena Breakout</a>
+            <a href="guide.html?game=minecraft">Minecraft</a>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <h3>Skill Tree Snapshot</h3>
+          <div class="stat-grid">
+            <div class="stat-box"><strong>10</strong><span>Featured Games</span></div>
+            <div class="stat-box"><strong>6</strong><span>Core Genres</span></div>
+            <div class="stat-box"><strong>0</strong><span>Pop-Up Ads</span></div>
+            <div class="stat-box"><strong>100%</strong><span>Local &amp; Fast</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured Game Guides</h2>
+            <p>Jump straight into structured overviews, controls, and pro tips.</p>
+          </div>
+          <a href="games.html" class="btn btn-outline">Browse All Games →</a>
+        </div>
+        <div class="card-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0.5rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Why Skill Tree?</h2>
+            <p>Designed to fix the common frustrations of bloated wiki sites.</p>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>Clean Reading Layout</h3>
+            <p>No autoplay videos, floating banners, or giant sidebars squeezing your text into a narrow column.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Structured by Mechanics</h3>
+            <p>Every game uses the same predictable tabs: Overview, Controls, and Pro Tips so you find answers in seconds.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Local Bookmarks &amp; Dark Mode</h3>
+            <p>Save your favorite guides and switch between high-contrast Light and Dark modes—stored right in your browser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0.5rem;">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <h2 style="margin-bottom:0.25rem;">Get Weekly Patch &amp; Guide Notes</h2>
+            <p style="color:#D4D4D8;">Simple mechanics breakdowns—never spam.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <input type="email" id="newsletterEmail" placeholder="you@example.com" aria-label="Email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:#FFFFFF;">Skill<span style="color:var(--red);">Tree</span></strong> — Clean, ad-free game guides and mechanics wiki.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="guide.html">Wiki Reader</a>
+        <a href="submit.html">Submit Guide</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
